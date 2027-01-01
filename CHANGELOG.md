@@ -1,3 +1,9 @@
+## [1.2.6](https://github.com/Banten-IT-Solutions/BITS-Tailscale/compare/v1.2.5...v1.2.6) (2027-01-01)
+
+### Bug Fixes
+
+* **ci:** use Node 26 for semantic-release ([#13](https://github.com/Banten-IT-Solutions/BITS-Tailscale/issues/13)) ([a133b9c](https://github.com/Banten-IT-Solutions/BITS-Tailscale/commit/a133b9c3e00be038d7a9ee06716975bcc6d5a7ae))
+
 ## [1.2.5](https://github.com/Banten-IT-Solutions/BITS-Tailscale/compare/v1.2.4...v1.2.5) (2026-09-29)
 
 
